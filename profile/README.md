@@ -2,7 +2,7 @@
 
 **Instituto Federal de São Paulo (IFSP) - Campus Araraquara**
 
-Bem-vindo à organização do projeto de desenvolvimento do **Sistema Web de Gestão Operacional e Institucional - Lar Escola Redenção (L.E.R.)**! Esta é uma plataforma web desenvolvida para a OSC Lar Escola Redenção, dividida entre um portal público de transparência e um sistema administrativo para gestão interna de matrículas, presenças e ocorrências.
+Bem-vindo à organização do projeto de desenvolvimento do **Sistema Web de Gestão Operacional e Institucional - Lar Escola Redenção (L.E.R.)**! Esta é uma plataforma web desenvolvida para a OSC Lar Escola Redenção, dividida entre um portal público e um sistema administrativo para gestão interna.
 
 ## Membros da Equipe
 
