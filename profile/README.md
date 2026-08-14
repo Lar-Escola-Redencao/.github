@@ -1,7 +1,8 @@
+# Organização de Desenvolvimento - Lar Escola Redenção
 
-# Organização de Desenvolvimento - Lar Escola Redenção (L.E.R.)
+Bem-vindo à organização do GitHub dedicada ao desenvolvimento do projeto "**Sistema Web de Gestão Operacional e Institucional L.E.R.**"! 
 
-Bem-vindo à organização do GitHub dedicada ao desenvolvimento do projeto **Lar Escola Redenção**! Esta é uma plataforma web desenvolvida para a OSC Lar Escola Redenção, dividida entre um portal público e um sistema administrativo para gestão interna.
+Esta é uma plataforma web desenvolvida para a OSC Lar Escola Redenção, dividida entre um portal público e um sistema administrativo para gestão interna.
 
 ## Membros da Equipe
 
